@@ -6,3 +6,5 @@
 * <p style="font-size: 20px;">Zutrittssteuerung durchgängig vom Parkplatz zum IT-Rack mit <b>Smart Cards</b> und <b>Biometrie</b> - nahtlos integriert in das C-CURE 9000 Zutrittskontroll-System</p>
 * <p style="font-size: 20px;">Größtmögliches Sicherheitslevel mit <b>Handvenenscanner: False acceptance Rate</b> ca. <b>0,00001%</b></p>
 * <p style="font-size: 20px;"><b>Zwei-Faktor Authentifizierung</b> mit Smart Card und Handvenenscanner</p>
+
+***
