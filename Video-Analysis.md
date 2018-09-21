@@ -1,5 +1,5 @@
 # Video-Analyse & Drohnenmonitoring
-<img src="https://www.thing-it.com/portal/customers/5a28d7246793ff0a4cd04a4d/meshes/5a28da800d610c0db9dddc63/files/5a9d57dd-4808-4b7b-b494-42d513b2dd2f.gif" height="200px" /> <img src="https://www.thing-it.com/portal/customers/5a28d7246793ff0a4cd04a4d/meshes/5a28da800d610c0db9dddc63/files/da94d897-3bac-4e86-b8c8-d610ba0ed4cf.gif" height="200px"></img>
+<img src="https://www.thing-it.com/portal/customers/5a28d7246793ff0a4cd04a4d/meshes/5a28da800d610c0db9dddc63/files/5a9d57dd-4808-4b7b-b494-42d513b2dd2f.gif" height="180px" /> <img src="https://www.thing-it.com/portal/customers/5a28d7246793ff0a4cd04a4d/meshes/5a28da800d610c0db9dddc63/files/da94d897-3bac-4e86-b8c8-d610ba0ed4cf.gif" height="180px"></img>
 
 </div>
 
