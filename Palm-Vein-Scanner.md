@@ -1,4 +1,4 @@
-<div align="center"><p style="font-size: 36px; color: #555555">Integrierte biometrische Zutrittssteuerung</p></div>
+# Integrierte biometrische Zutrittssteuerung
 <div align="center"><img src="https://www.future-thinking.de/wp-content/uploads/2018/04/ManuScan_door_quer_16x7-1280x561-420x235.jpg"></img><img src="https://78.media.tumblr.com/9c9ccfe62f72ef475f37be076f0b8a8a/tumblr_n42yj5Ke051qav3uso2_500.gif" style='width: 420px;'></img></div>
 
 * <p style="font-size: 20px;">Zutrittssteuerung durchgängig vom Parkplatz zum IT-Rack mit <b>Smart Cards</b> und <b>Biometrie</b> - nahtlos integriert in das C-CURE 9000 Zutrittskontroll-System</p>
